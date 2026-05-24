@@ -1,0 +1,39 @@
+# Ficheiros e pastas gerados pelo Gradle e de build
+build/
+.gradle/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# Ficheiros locais do Android Studio e IntelliJ
+.idea/
+.navigation/
+local.properties
+*.iml
+*.ipr
+*.iws
+
+# Chaves de Assinatura (MUITO IMPORTANTE!)
+# Evita que a chave que criou para gerar o APK de Release seja enviada para a internet
+*.jks
+*.keystore
+
+# Ficheiros gerados pelo Sistema Operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log do Gradle
+hs_err_pid*.log
+
+# Caches de testes
+com_crashlytics_export_strings.xml
+mockable-android-*.jar
